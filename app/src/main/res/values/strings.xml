@@ -1,0 +1,64 @@
+<resources>
+    <string name="app_name">ProjectClima</string>
+    <string name="default_web_client_id">YOUR_WEB_CLIENT_ID_HERE</string>
+
+    <!-- Common -->
+    <string name="welcome">Welcome</string>
+    <string name="loading">Loading...</string>
+    <string name="error">Error</string>
+    <string name="success">Success</string>
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+
+    <!-- Login -->
+    <string name="welcome_back">Welcome Back</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="login">Login</string>
+    <string name="create_account">Create Account</string>
+    <string name="sign_in_with_google">Sign in with Google</string>
+    <string name="dont_have_account">Don\'t have an account?</string>
+
+    <!-- Register -->
+    <string name="create_your_account">Create Your Account</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="register">Register</string>
+    <string name="already_have_account">Already have an account?</string>
+
+    <!-- Main Activity -->
+    <string name="project_clima">ProjectClima</string>
+    <string name="refresh_weather">Refresh Weather</string>
+    <string name="force_refresh">Force Refresh</string>
+    <string name="settings">Settings</string>
+    <string name="feels_like">Feels Like</string>
+    <string name="humidity">Humidity</string>
+    <string name="wind_speed">Wind Speed</string>
+    <string name="pressure">Pressure</string>
+    <string name="offline_data">📱 Offline Data</string>
+
+    <!-- Settings -->
+    <string name="profile">Profile</string>
+    <string name="change_photo">Change Photo</string>
+    <string name="preferences">Preferences</string>
+    <string name="language">Language</string>
+    <string name="english">English</string>
+    <string name="afrikaans">Afrikaans</string>
+    <string name="zulu">Zulu</string>
+    <string name="temperature_units">Temperature Units</string>
+    <string name="celsius">Celsius (°C)</string>
+    <string name="fahrenheit">Fahrenheit (°F)</string>
+    <string name="notifications">Notifications</string>
+    <string name="save_settings">Save Settings</string>
+    <string name="logout">Logout</string>
+
+    <!-- Weather -->
+    <string name="weather_updated">Weather updated</string>
+    <string name="weather_update_failed">Failed to update weather</string>
+    <string name="network_error">Network error</string>
+
+    <!-- Notifications -->
+    <string name="notification_channel_name">Weather Alerts</string>
+    <string name="notification_channel_description">Weather updates and alerts</string>
+    <string name="weather_alert_title">Weather Alert</string>
+    <string name="daily_weather_update">Daily Weather Update</string>
+</resources>

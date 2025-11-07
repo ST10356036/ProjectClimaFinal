@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "761140389015",
+    "project_id": "projectclima-ed5da",
+    "storage_bucket": "projectclima-ed5da.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:761140389015:android:1bb79d29e83ab7c65735d2",
+        "android_client_info": {
+          "package_name": "com.example.projectclima"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA7szN1ooJmf40pi6trbsynX8D4lrWTSYA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
